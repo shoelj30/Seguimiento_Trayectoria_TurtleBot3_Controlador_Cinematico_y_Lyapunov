@@ -1,10 +1,16 @@
-# Aporte de Shoel Arteaga al avance de Robótica
+# Repositorio del proyecto de Robótica
 
 Tema 1: seguimiento de trayectoria del TurtleBot3 con controlador cinemático y de Lyapunov. Modalidad A, hardware del laboratorio. Robótica IEAD842, EPN, periodo 2026-B.
 
-La encomienda de Shoel comprende la sección 4 del informe, su script de verificación, la organización del repositorio con un README reproducible y la integración de las diapositivas. Su exposición corresponde a las láminas 7 y 8, aproximadamente dos minutos. Esta carpeta contiene ese aporte; los integrantes añadirán sus propias secciones cuando estén listas.
+Este repositorio es compartido por el equipo. La encomienda de Shoel comprende la sección 4 del informe, su script de verificación, la organización del repositorio con un README reproducible y la integración de las diapositivas. Su exposición corresponde a las láminas 7 y 8, aproximadamente dos minutos. Su aporte está disponible; los integrantes añadirán sus propias secciones cuando estén listas.
 
-## Qué entregar y qué consultar
+## Organización del equipo
+
+Las cuatro carpetas acordadas están preparadas: `docs/` para el informe y la documentación; `config/` para los parámetros del robot; `kinematics/` para el modelo cinemático y su validación; y `state_space/` para el análisis de Shoel. Los README de `config/` y `kinematics/` conservan esas carpetas en Git y describen los aportes pendientes.
+
+La estructura está preparada para colaborar, pero los accesos se conceden en GitHub. Los compañeros necesitan invitaciones aceptadas con acceso de escritura. El docente debe poder consultar el repositorio. En un repositorio privado de cuenta personal, GitHub solo admite colaboradores con escritura; para asignarle un rol de lectura individual se necesita un repositorio de organización. Fuente: https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/repository-access-and-collaboration/permission-levels-for-a-personal-account-repository.
+
+## Aporte de Shoel: qué entregar y qué consultar
 
 | Archivo | Para qué sirve |
 | --- | --- |
