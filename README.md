@@ -2,15 +2,22 @@
 
 Tema 1: seguimiento de trayectoria del TurtleBot3 con controlador cinemático y de Lyapunov. Modalidad A, hardware del laboratorio. Robótica IEAD842, EPN, periodo 2026-B.
 
-Este repositorio es compartido por el equipo. La encomienda de Shoel comprende la sección 4 del informe, su script de verificación, la organización del repositorio con un README reproducible y la integración de las diapositivas. Su exposición corresponde a las láminas 7 y 8, aproximadamente dos minutos. Su aporte está disponible; los integrantes añadirán sus propias secciones cuando estén listas.
+Este repositorio es compartido por el equipo. La encomienda de Shoel Arteaga comprende la sección 4 del informe, su script de verificación, la organización del repositorio con un README reproducible y la integración de las diapositivas. Su exposición corresponde a las láminas 7 y 8, aproximadamente dos minutos. Su aporte está disponible; los integrantes añadirán sus propias secciones cuando estén listas.
 
-## Organización del equipo
+## Equipo
 
-Las cuatro carpetas acordadas están preparadas: `docs/` para el informe y la documentación; `config/` para los parámetros del robot; `kinematics/` para el modelo cinemático y su validación; y `state_space/` para el análisis de Shoel. Los README de `config/` y `kinematics/` conservan esas carpetas en Git y describen los aportes pendientes.
+| Integrante | Responsabilidad |
+| --- | --- |
+| Carina Lora | Contexto, planificación e integración del informe |
+| Lizbeth Quinga | Descripción del robot, parámetros y sistemas de referencia |
+| Alexis Pulupa | Modelo cinemático y validación |
+| Shoel Arteaga | Espacio de estados, repositorio y presentación |
+
+Las cuatro carpetas acordadas están preparadas: `docs/` para el informe y la documentación; `config/` para los parámetros del robot; `kinematics/` para el modelo cinemático y su validación; y `state_space/` para el análisis de Shoel Arteaga. Los README de `config/` y `kinematics/` conservan esas carpetas en Git y describen los aportes pendientes.
 
 La estructura está preparada para colaborar, pero los accesos se conceden en GitHub. Los compañeros necesitan invitaciones aceptadas con acceso de escritura. El docente debe poder consultar el repositorio. En un repositorio privado de cuenta personal, GitHub solo admite colaboradores con escritura; para asignarle un rol de lectura individual se necesita un repositorio de organización. Fuente: https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/repository-access-and-collaboration/permission-levels-for-a-personal-account-repository.
 
-## Aporte de Shoel: qué entregar y qué consultar
+## Entregables
 
 | Archivo | Para qué sirve |
 | --- | --- |
@@ -19,12 +26,12 @@ La estructura está preparada para colaborar, pero los accesos se conceden en Gi
 | [Tabla de equilibrios](results/tabla_3_equilibrios.csv) | Tres casos matemáticos con el rango de controlabilidad |
 | [Resultados completos](results/verificacion_modelo.json) | Salida del script, matrices y errores de la comprobación numérica |
 | [Desarrollo explicado](docs/seccion_4_espacio_estados.md) | Derivación ampliada para estudiar y preparar la defensa |
-| [Presentación](slides/README.md) y [guion de Shoel](slides/guion_shoel.md) | Ubicación de las diapositivas y explicación para exponer las láminas 7 y 8 |
+| [Presentación](slides/README.md) y [guion de Shoel Arteaga](slides/guion_shoel.md) | Ubicación de las diapositivas y explicación para exponer las láminas 7 y 8 |
 | [Registro de IA](docs/uso_IA.md) | Información para completar la declaración que exige la consigna |
 
-La presentación grupal sigue siendo un borrador: la parte de Shoel está desarrollada y la integración final depende de recibir los aportes del resto. La entrega para el informe es el Word; los demás archivos permiten reproducir y defender sus cálculos.
+La presentación grupal sigue siendo un borrador: la parte de Shoel Arteaga está desarrollada y la integración final depende de recibir los aportes del resto. La entrega para el informe es el Word; los demás archivos permiten reproducir y defender sus cálculos.
 
-## Ejecutar la verificación
+## Verificación
 
 Entorno comprobado: Python 3.14.4. Desde la carpeta del repositorio:
 
@@ -39,7 +46,7 @@ Si el entorno ya está instalado, basta con activarlo y ejecutar el último coma
 
 Estas pruebas verifican las ecuaciones. La validación física del robot y la Tabla 2 corresponden a la sección 3. Como las entradas elegidas son v y ω, la sección 4 no requiere esperar las mediciones de r y L.
 
-## Archivos técnicos del repositorio
+## Configuración
 
 `requirements.txt` fija las dependencias. `.gitignore` evita subir el entorno virtual y archivos temporales. `.gitattributes` conserva formatos de texto consistentes. `.github/workflows/verificacion.yml` ejecuta la comprobación del modelo en GitHub.
 
