@@ -46,6 +46,16 @@ Si el entorno ya está instalado, basta con activarlo y ejecutar el último coma
 
 Estas pruebas verifican las ecuaciones. La validación física del robot y la Tabla 2 corresponden a la sección 3. Como las entradas elegidas son v y ω, la sección 4 no requiere esperar las mediciones de r y L.
 
+## Verificación automática
+
+El [workflow](.github/workflows/verificacion.yml) ejecuta el mismo script en una máquina de GitHub. Prepara Python, instala las dependencias y comprueba los jacobianos, los equilibrios y la controlabilidad. Si una comprobación falla, la ejecución muestra un error.
+
+Se activa al subir cambios del modelo, las dependencias o el propio workflow a `main`, y en solicitudes de cambios hacia esa rama. También puede iniciarse desde **Actions → Verificar modelo → Run workflow**. Al terminar correctamente, el resumen incluye **Artifacts → resultados-modelo**, con el JSON y el CSV generados, disponibles durante siete días.
+
+Los cálculos están programados en `state_space/verificar_modelo.py`; el workflow automatiza su ejecución. Es una ayuda opcional para comprobar que el código sigue funcionando después de los cambios del equipo. El mismo análisis puede ejecutarse en la computadora con los comandos anteriores. Los resultados automáticos no acreditan ensayos con el robot real.
+
+Documentación: [GitHub Actions](https://docs.github.com/en/actions/get-started/understand-github-actions) y [ejecución manual](https://docs.github.com/en/actions/how-tos/manage-workflow-runs/manually-run-a-workflow).
+
 ## Configuración
 
 `requirements.txt` fija las dependencias. `.gitignore` evita subir el entorno virtual y archivos temporales. `.gitattributes` conserva formatos de texto consistentes.

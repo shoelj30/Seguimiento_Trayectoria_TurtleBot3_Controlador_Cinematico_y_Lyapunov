@@ -1,0 +1,45 @@
+name: Verificar modelo
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'state_space/**'
+      - 'requirements.txt'
+      - '.github/workflows/verificacion.yml'
+  pull_request:
+    branches: [main]
+    paths:
+      - 'state_space/**'
+      - 'requirements.txt'
+      - '.github/workflows/verificacion.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  espacio-estados:
+    name: Comprobación matemática
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - name: Preparar Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: '3.14'
+          cache: pip
+      - name: Instalar dependencias
+        run: python -m pip install -r requirements.txt
+      - name: Verificar modelo
+        run: python -m state_space.verificar_modelo
+      - name: Guardar resultados
+        uses: actions/upload-artifact@v7
+        with:
+          name: resultados-modelo
+          path: |
+            results/verificacion_modelo.json
+            results/tabla_3_equilibrios.csv
+          if-no-files-found: error
+          retention-days: 7
