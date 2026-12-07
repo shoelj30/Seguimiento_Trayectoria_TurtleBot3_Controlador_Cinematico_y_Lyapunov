@@ -48,8 +48,8 @@ Estas pruebas verifican las ecuaciones. La validación física del robot y la Ta
 
 ## Configuración
 
-`requirements.txt` fija las dependencias. `.gitignore` evita subir el entorno virtual y archivos temporales. `.gitattributes` conserva formatos de texto consistentes. `.github/workflows/verificacion.yml` ejecuta la comprobación del modelo en GitHub.
+`requirements.txt` fija las dependencias. `.gitignore` evita subir el entorno virtual y archivos temporales. `.gitattributes` conserva formatos de texto consistentes.
 
 La carpeta `.venv` es el entorno local de Python: aparece en el explorador, pero Git la ignora y no forma parte de la entrega. `state_space/__init__.py` permite ejecutar el script como módulo.
 
-Para incorporar cambios, revisar los archivos en GitHub Desktop, hacer un commit con una descripción concreta y usar **Push origin**. Cada integrante debe aportar desde su propia identidad de Git y poder explicar lo que entrega.
+Para incorporar cambios, revisar los archivos en GitHub Desktop, hacer un commit con una descripción concreta y usar **Push origin**. Cada integrante debe aportar desde su propia identidad de Git y poder explicar lo que entrega. Usar mensajes de commit de una o dos palabras, como «Modelo inicial» o «Equipo completo».
