@@ -1,12 +1,26 @@
-# Seguimiento de trayectoria del TurtleBot3 con controlador cinemático y de Lyapunov
+# Aporte de Shoel Arteaga al avance de Robótica
 
-Proyecto de Robótica IEAD842, periodo 2026-B, Escuela Politécnica Nacional. Tema 1, modalidad A: hardware del laboratorio.
+Tema 1: seguimiento de trayectoria del TurtleBot3 con controlador cinemático y de Lyapunov. Modalidad A, hardware del laboratorio. Robótica IEAD842, EPN, periodo 2026-B.
 
-El avance de la semana 8 cubre la descripción del robot, los parámetros, la cinemática validada y el análisis en espacio de estados. Las trayectorias circular y lemniscata, la dinámica y la comparación de controladores corresponden a la entrega final.
+La encomienda de Shoel comprende la sección 4 del informe, su script de verificación, la organización del repositorio con un README reproducible y la integración de las diapositivas. Su exposición corresponde a las láminas 7 y 8, aproximadamente dos minutos. Esta carpeta contiene ese aporte; los integrantes añadirán sus propias secciones cuando estén listas.
 
-## Ejecutar la sección 4
+## Qué entregar y qué consultar
 
-Se necesita Python 3.14 para reproducir el entorno comprobado en esta computadora. Desde la carpeta del repositorio:
+| Archivo | Para qué sirve |
+| --- | --- |
+| [Sección 4 en Word](docs/Seccion_4_Shoel_Arteaga.docx) | Texto de una página para integrar en el informe grupal: estado y entradas, equilibrios, jacobianos, Tabla 3 e interpretación |
+| [Script de verificación](state_space/verificar_modelo.py) | Evidencia reproducible de los cálculos simbólicos y numéricos |
+| [Tabla de equilibrios](results/tabla_3_equilibrios.csv) | Tres casos matemáticos con el rango de controlabilidad |
+| [Resultados completos](results/verificacion_modelo.json) | Salida del script, matrices y errores de la comprobación numérica |
+| [Desarrollo explicado](docs/seccion_4_espacio_estados.md) | Derivación ampliada para estudiar y preparar la defensa |
+| [Presentación](slides/README.md) y [guion de Shoel](slides/guion_shoel.md) | Ubicación de las diapositivas y explicación para exponer las láminas 7 y 8 |
+| [Registro de IA](docs/uso_IA.md) | Información para completar la declaración que exige la consigna |
+
+La presentación grupal sigue siendo un borrador: la parte de Shoel está desarrollada y la integración final depende de recibir los aportes del resto. La entrega para el informe es el Word; los demás archivos permiten reproducir y defender sus cálculos.
+
+## Ejecutar la verificación
+
+Entorno comprobado: Python 3.14.4. Desde la carpeta del repositorio:
 
 ```bash
 python3 -m venv .venv
@@ -15,38 +29,14 @@ python -m pip install -r requirements.txt
 python -m state_space.verificar_modelo
 ```
 
-El programa deduce los jacobianos con SymPy, prueba tres poses de equilibrio y contrasta las derivadas con diferencias centrales. Guarda los resultados en `results/verificacion_modelo.json` y `results/tabla_3_equilibrios.csv`. Un error en las comprobaciones termina la ejecución con un código distinto de cero.
+Si el entorno ya está instalado, basta con activarlo y ejecutar el último comando. El programa calcula los jacobianos con SymPy, verifica tres equilibrios y contrasta las derivadas con diferencias centrales. Actualiza los dos archivos de `results/` y termina con error si una comprobación falla.
 
-Los casos son verificaciones matemáticas. No constituyen mediciones del robot ni sustituyen la validación cinemática de la Tabla 2. El modelo usa velocidades del cuerpo como entradas, por lo que esta sección no necesita valores de radio ni separación de ruedas. La sección 3 sí requiere esos parámetros.
+Estas pruebas verifican las ecuaciones. La validación física del robot y la Tabla 2 corresponden a la sección 3. Como las entradas elegidas son v y ω, la sección 4 no requiere esperar las mediciones de r y L.
 
-## Archivos y responsables
+## Archivos técnicos del repositorio
 
-| Ruta | Contenido | Responsable según el reparto del equipo |
-| --- | --- | --- |
-| `docs/seccion_4_espacio_estados.md` | Desarrollo matemático y explicación | Shoel Arteaga |
-| `docs/Seccion_4_Shoel_Arteaga.docx` | Sección editable para integrar en el informe | Shoel Arteaga |
-| `state_space/` | Verificación simbólica y numérica | Shoel Arteaga |
-| `config/tb3_params.json` | Parámetros, fuentes y marcos verificados | Liz |
-| `kinematics/` | Modelo cinemático y validación de la sección 3 | Cuarto integrante, nombre pendiente |
-| `data/` | Datos y descripción de los ensayos del laboratorio | Liz y responsable de cinemática |
-| `docs/` | Secciones 1 y 5, referencias e integración del informe | Cari |
-| `slides/` | Guion, enlace y coordinación de diapositivas | Shoel Arteaga, con aportes de todos |
+`requirements.txt` fija las dependencias. `.gitignore` evita subir el entorno virtual y archivos temporales. `.gitattributes` conserva formatos de texto consistentes. `.github/workflows/verificacion.yml` ejecuta la comprobación del modelo en GitHub.
 
-La sección de Shoel está desarrollada. Las carpetas de los otros integrantes contienen instrucciones de integración y datos pendientes, no contribuciones atribuidas a ellos.
+La carpeta `.venv` es el entorno local de Python: aparece en el explorador, pero Git la ignora y no forma parte de la entrega. `state_space/__init__.py` permite ejecutar el script como módulo.
 
-## Trabajo con GitHub Desktop
-
-1. Abrir este repositorio en GitHub Desktop y seleccionar **Fetch origin** antes de comenzar.
-2. Crear una rama para la actividad, por ejemplo `shoel/espacio-estados`, `liz/parametros` o `cari/contexto-plan`.
-3. Revisar los cambios y hacer commits que describan aportes reales. Cada integrante debe usar su propia identidad de Git.
-4. Publicar la rama y abrir una solicitud de cambios hacia `main`. Revisar la verificación automática antes de integrarla.
-
-El repositorio se prepara con visibilidad privada. Para que el docente pueda revisarlo, añadir su cuenta y las de los compañeros en **Settings → Collaborators**. Los usuarios están pendientes. La existencia de un commit inicial con asistencia de IA no acredita por sí sola dominio del contenido ni trabajo de los demás integrantes.
-
-## Datos pendientes
-
-Faltan el número de grupo, el nombre completo del cuarto integrante, los correos institucionales, el escenario industrial acordado, los parámetros medidos, los registros experimentales y la distribución/versiones de ROS 2 del laboratorio. No reemplazar esos datos con los números de ejemplo de la conversación.
-
-## Integridad y alcance
-
-Consultar `docs/uso_IA.md` para la declaración de la asistencia utilizada. Cada integrante debe verificar y poder explicar su parte antes de firmar la declaración institucional. El informe conserva el límite de cinco páginas, sin referencias ni anexos. La presentación tiene un máximo de diez diapositivas y ocho minutos.
+Para incorporar cambios, revisar los archivos en GitHub Desktop, hacer un commit con una descripción concreta y usar **Push origin**. Cada integrante debe aportar desde su propia identidad de Git y poder explicar lo que entrega.
