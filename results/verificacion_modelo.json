@@ -1,0 +1,165 @@
+{
+  "alcance": "Verificación matemática del modelo cinemático. Sin datos experimentales.",
+  "estado": [
+    "x [m]",
+    "y [m]",
+    "theta [rad]"
+  ],
+  "entrada": [
+    "v [m/s]",
+    "omega [rad/s]"
+  ],
+  "f_simbolica": "Matrix([[v*cos(theta)], [v*sin(theta)], [omega]])",
+  "A_simbolica": "Matrix([[0, 0, -v*sin(theta)], [0, 0, v*cos(theta)], [0, 0, 0]])",
+  "B_simbolica": "Matrix([[cos(theta), 0], [sin(theta), 0], [0, 1]])",
+  "equilibrios": "Toda pose (x*,y*,theta*) con v*=0 y omega*=0.",
+  "rango_simbolico_C_reposo": 2,
+  "corchete_g1_g2": "Matrix([[sin(theta)], [-cos(theta)], [0]])",
+  "det_campos_y_corchete": "1",
+  "condicion_controlabilidad_no_lineal": "Modelo ideal, entradas con ambos signos y sin obstáculos locales.",
+  "casos_equilibrio": [
+    {
+      "caso": "E0",
+      "theta_rad": 0.0,
+      "v_m_s": 0.0,
+      "omega_rad_s": 0.0,
+      "norma_f": 0.0,
+      "rango_C": 2,
+      "A": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "B": [
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "caso": "E90",
+      "theta_rad": 1.5707963267948966,
+      "v_m_s": 0.0,
+      "omega_rad_s": 0.0,
+      "norma_f": 0.0,
+      "rango_C": 2,
+      "A": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "B": [
+        [
+          6.123233995736766e-17,
+          0.0
+        ],
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "caso": "E180",
+      "theta_rad": 3.141592653589793,
+      "v_m_s": 0.0,
+      "omega_rad_s": 0.0,
+      "norma_f": 0.0,
+      "rango_C": 2,
+      "A": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "B": [
+        [
+          -1.0,
+          0.0
+        ],
+        [
+          1.2246467991473532e-16,
+          0.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ]
+    }
+  ],
+  "comprobacion_jacobianos_por_diferencias": [
+    {
+      "theta_rad": 0.0,
+      "error_max_A": 1.9984014443252818e-14,
+      "error_max_B": 1.000088900582341e-12
+    },
+    {
+      "theta_rad": 0.7853981633974483,
+      "error_max_A": 5.2077508971848374e-12,
+      "error_max_B": 2.861377801366416e-12
+    },
+    {
+      "theta_rad": 1.5707963267948966,
+      "error_max_A": 9.89199000489549e-12,
+      "error_max_B": 1.000088900582341e-12
+    },
+    {
+      "theta_rad": -1.0471975511965976,
+      "error_max_A": 9.600695238809465e-12,
+      "error_max_B": 1.000088900582341e-12
+    }
+  ],
+  "versiones": {
+    "numpy": "2.5.5",
+    "sympy": "1.14.0"
+  }
+}
