@@ -1,0 +1,4 @@
+caso,entrada,salida_esperada,salida_modelo,error
+Configuración de reposo,"v=0.00 m/s, w=0.00 rad/s, T=5 s (wR=0.00, wL=0.00 rad/s)","(0.0000 m, 0.0000 m, 0.00°)","(0.0000 m, 0.0000 m, 0.00°)",0.00e+00 m / 0.00e+00 rad
+Caso geométrico conocido (línea recta),"v=0.15 m/s, w=0.00 rad/s, T=4 s (wR=4.55, wL=4.55 rad/s)","(0.6000 m, 0.0000 m, 0.00°)","(0.6000 m, 0.0000 m, 0.00°)",3.22e-15 m / 0.00e+00 rad
+Caso geométrico conocido (giro 90°),"v=0.00 m/s, w=pi/4 rad/s, T=2 s (wR=1.90, wL=-1.90 rad/s)","(0.0000 m, 0.0000 m, 90.00°)","(0.0000 m, 0.0000 m, 90.00°)",0.00e+00 m / 5.55e-15 rad
