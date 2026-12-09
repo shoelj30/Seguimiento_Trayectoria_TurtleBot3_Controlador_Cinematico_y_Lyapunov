@@ -1,6 +1,12 @@
 # Parámetros del robot
 
+<div align="justify">
+
 Responsable: Lizbeth Quinga. Esta carpeta reúne la evidencia de la [sección 2](../docs/secciones/seccion_2_sistema.md).
+
+</div>
+
+
 
 | Evidencia por incorporar | Información necesaria |
 | --- | --- |
@@ -10,4 +16,8 @@ Responsable: Lizbeth Quinga. Esta carpeta reúne la evidencia de la [sección 2]
 | Marcos y transformaciones | Captura o registro de tf2 y transformación del sensor respecto del cuerpo |
 | Límites de operación | Valor nominal y límite adoptado con su justificación |
 
+<div align="justify">
+
 Los parámetros utilizados en el modelo deberán coincidir con la Tabla 1. Las mediciones, sus fuentes y la validación cinemática se actualizarán de forma coordinada.
+
+</div>

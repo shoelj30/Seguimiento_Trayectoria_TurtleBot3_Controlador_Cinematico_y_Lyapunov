@@ -1,6 +1,12 @@
 # Anexo A. Declaración de uso de herramientas de IA
 
+<div align="justify">
+
 La tabla registra los usos identificados hasta la reorganización del avance. Cada integrante deberá añadir cualquier uso adicional de IA en su aporte y registrar su revisión antes de suscribir la declaración.
+
+</div>
+
+
 
 | Herramienta | ¿Para qué se usó? | ¿En qué parte del informe o del código? | Verificado por |
 | --- | --- | --- | --- |

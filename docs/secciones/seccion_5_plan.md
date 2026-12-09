@@ -1,10 +1,22 @@
 # 5. Plan de trabajo, riesgos y contribuciones
 
+<div align="justify">
+
 Responsable: Lizbeth Quinga. Estado: tablas preparadas para completar y acordar con el equipo. Extensión orientativa: una página.
+
+</div>
+
+
 
 ## Cronograma
 
+<div align="justify">
+
 La secuencia es una propuesta de planificación. Los responsables futuros se acordarán considerando la rotación de roles; no se deducen automáticamente del reparto del avance.
+
+</div>
+
+
 
 **Tabla 4. Cronograma hasta la entrega final.**
 
@@ -21,7 +33,13 @@ La secuencia es una propuesta de planificación. Los responsables futuros se aco
 
 ## Riesgos
 
+<div align="justify">
+
 Completar al menos dos riesgos con contingencias aplicables. Los ejemplos son candidatos; la probabilidad y el impacto deben estimarse según las condiciones reales.
+
+</div>
+
+
 
 **Tabla 5. Riesgos y mitigación.**
 
@@ -42,4 +60,8 @@ Completar al menos dos riesgos con contingencias aplicables. Los ejemplos son ca
 | Alexis Pulupa | Sección 3 | [Confirmar descripción con el autor] | `kinematics/` y resultados de la Tabla 2; commits dce6d75, cd7101b y df63c11 |
 | Carina Lora | Sección 4 y Anexo B | [Registrar revisión y aportes propios al material disponible] | [Archivos y commits correspondientes] |
 
+<div align="justify">
+
 El reparto y la contribución realizada son registros diferentes. La tabla definitiva debe reflejar aportes comprobables, incluidos los materiales previos que se reutilicen, y coincidir con el historial del repositorio.
+
+</div>

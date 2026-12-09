@@ -1,6 +1,12 @@
 # Anexo C. Guion de la exposición
 
+<div align="justify">
+
 Cada integrante completará el contenido a partir de sus diapositivas. Esta tabla organiza el guion escrito; no contiene diapositivas ni modifica la presentación. El esquema conserva los ocho minutos orientativos de la plantilla y puede ajustarse sin superar diez diapositivas y ocho minutos.
+
+</div>
+
+
 
 | N.º | Tema | Contenido por completar | Tiempo propuesto | Expone |
 | --- | --- | --- | --- | --- |

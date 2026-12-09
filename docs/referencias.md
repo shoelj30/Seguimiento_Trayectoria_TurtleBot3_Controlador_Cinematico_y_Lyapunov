@@ -1,14 +1,44 @@
 # Referencias
 
+<div align="justify">
+
 Bibliografía inicial compartida, en formato IEEE. La numeración se revisará según la primera aparición de las fuentes en el informe integrado.
+
+</div>
+
+
+
+<div align="justify">
 
 [1] K. M. Lynch y F. C. Park, *Modern Robotics: Mechanics, Planning, and Control*. Cambridge University Press, 2017, secs. 13.3.1–13.3.2. [Sitio del libro](https://hades.mech.northwestern.edu/index.php/Modern_Robotics). Material complementario consultado de los autores: [modelado no holónomo](https://modernrobotics.northwestern.edu/nu-gm-book-resource/13-3-1-modeling-of-nonholonomic-wheeled-mobile-robots/) y [controlabilidad](https://modernrobotics.northwestern.edu/nu-gm-book-resource/13-3-2-controllability-of-wheeled-mobile-robots-part-4-of-4/).
 
+</div>
+
+
+
+<div align="justify">
+
 [2] R. Siegwart, I. R. Nourbakhsh y D. Scaramuzza, *Introduction to Autonomous Mobile Robots*, 2.ª ed. MIT Press, 2011. ISBN 9780262015356. [Ficha y descripción editorial consultadas](https://mitpress.mit.edu/9780262015356/introduction-to-autonomous-mobile-robots/).
+
+</div>
+
+
+
+<div align="justify">
 
 [3] ROBOTIS, «TurtleBot3: Features, Specifications and Components», *ROBOTIS e-Manual*. [En línea]. Disponible en: [manual oficial](https://emanual.robotis.com/docs/en/platform/turtlebot3/features/).
 
+</div>
+
+
+
+<div align="justify">
+
 [4] W. Meeussen, «Coordinate Frames for Mobile Platforms», *ROS Enhancement Proposal*, REP 105, 27 de octubre de 2010. [En línea]. Disponible en: [repositorio oficial de REP 105](https://github.com/ros-infrastructure/rep/blob/master/rep-0105.rst). [Texto fuente consultado](https://raw.githubusercontent.com/ros-infrastructure/rep/master/rep-0105.rst).
+
+</div>
+
+
 
 ## Uso de las fuentes
 

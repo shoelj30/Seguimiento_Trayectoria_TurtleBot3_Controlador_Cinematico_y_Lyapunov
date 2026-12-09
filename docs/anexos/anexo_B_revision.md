@@ -1,6 +1,12 @@
 # Anexo B. Autoevaluación del avance
 
+<div align="justify">
+
 Responsable: Carina Lora. Completar con «Sí», «Parcial» o «No» después de revisar el informe integrado. La página se anotará sobre el PDF definitivo. El anexo es opcional en la plantilla y se incluye según el reparto del equipo.
+
+</div>
+
+
 
 | Criterio | Pregunta de control | Sí / Parcial / No | Página |
 | --- | --- | --- | --- |
@@ -24,4 +30,8 @@ Responsable: Carina Lora. Completar con «Sí», «Parcial» o «No» después d
 | Uso de IA | ¿El Anexo A está actualizado, revisado y firmado? | [Revisar] | [Completar] |
 | Exposición | ¿El Anexo C coincide con la presentación y suma como máximo ocho minutos? | [Revisar] | [Completar] |
 
+<div align="justify">
+
 La presencia de un archivo o la ejecución correcta de un script no bastan para marcar todos los criterios como cumplidos. Registrar la evidencia y las correcciones que procedan.
+
+</div>
