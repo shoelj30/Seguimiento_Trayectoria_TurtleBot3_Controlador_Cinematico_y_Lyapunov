@@ -25,6 +25,7 @@ La asignación indica quién coordina cada apartado. Las contribuciones realizad
 | [Índice del avance](docs/README.md) | Orden de integración, responsables y pendientes |
 | [Secciones](docs/secciones/README.md) | Preparación de apartados para cada integrante del equipo |
 | [Referencias](docs/referencias.md) | Bibliografía compartida en formato IEEE y fuentes consultadas |
+| [Evidencias](evidencias/README.md) | Fotografías y capturas de mediciones, configuración y ensayos |
 | [Parámetros](config/README.md) | Mediciones, fuentes y marcos |
 | [Cinemática](kinematics/README.md) | Desarrollo de la cinemática del robot |
 | [Espacio de estados](state_space/README.md) | Definición del estado y las entradas, equilibrios y linealización |
