@@ -10,4 +10,4 @@ Responsable: Lizbeth Quinga. Esta carpeta reúne la evidencia de la [sección 2]
 | Marcos y transformaciones | Captura o registro de tf2 y transformación del sensor respecto del cuerpo |
 | Límites de operación | Valor nominal y límite adoptado con su justificación |
 
-Los parámetros nominales de los scripts de Alexis se conservan sin cambios. La incorporación de mediciones deberá coordinarse con su autor para mantener coherencia entre la Tabla 1, el código y la validación.
+Los parámetros utilizados en el modelo deberán coincidir con la Tabla 1. Las mediciones, sus fuentes y la validación cinemática se actualizarán de forma coordinada.

@@ -15,4 +15,3 @@ Cada integrante completará el contenido a partir de sus diapositivas. Esta tabl
 | 9 | Plan hasta la semana 16 | [Cronograma y entregables acordados; sección 5] | 0:45 | Lizbeth Quinga |
 | 10 | Riesgos y contribuciones | [Contingencias y aportes comprobados; sección 5] | 0:15 | Lizbeth Quinga |
 | | Total | | 8:00 | Todos |
-

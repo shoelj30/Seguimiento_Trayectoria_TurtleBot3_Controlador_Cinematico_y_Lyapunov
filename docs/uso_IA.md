@@ -1,5 +1,3 @@
 # Registro de uso de IA
 
-El registro vigente está en [Anexo A. Declaración de uso de herramientas de IA](anexos/anexo_A_IA.md). 
-
-s
+El registro de las herramientas utilizadas se encuentra en el [Anexo A](anexos/anexo_A_IA.md).
