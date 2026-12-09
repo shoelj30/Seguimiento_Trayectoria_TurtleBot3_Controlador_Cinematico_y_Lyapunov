@@ -7,3 +7,9 @@
 *.docx binary
 *.pptx binary
 *.pdf binary
+
+# Conservar los finales de línea de los aportes ya publicados.
+kinematics/registro_prueba_tb3.py -text
+kinematics/validacion_cinematica.py -text
+results/tabla_2_validacion.csv -text
+results/validacion_cinematica.json -text
