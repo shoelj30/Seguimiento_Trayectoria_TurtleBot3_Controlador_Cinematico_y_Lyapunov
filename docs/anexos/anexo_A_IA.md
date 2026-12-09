@@ -8,8 +8,8 @@ La tabla registra los usos identificados hasta la reorganización del avance. Ca
 
 
 
-| Herramienta | ¿Para qué se usó? | ¿En qué parte del informe o del código? | Verificado por |
+| Herramienta | ¿Para qué se usó? | ¿En qué parte del informe o del código? |
 | --- | --- | --- | --- |
-| Codex (OpenAI) | Organización del repositorio, apoyo en la redacción y consulta de bibliografía | Sección 1 y documentación | [Nombre y fecha, tras la revisión] |
-| Codex (OpenAI) | Apoyo en el desarrollo de ecuaciones y del script de comprobación | Sección 4, `state_space/` y sus resultados | [Nombre y fecha, tras la revisión] |
-| Gemini (Google) | Interpretación de la consigna y generación de propuestas de contenido, planificación y reparto | Borradores de secciones 1 a 5 | [Nombre y fecha, tras la revisión] |
+| Codex (OpenAI) | Organización del repositorio, apoyo en la redacción y consulta de bibliografía | Sección 1 y documentación | 
+| Codex (OpenAI) | Apoyo en el desarrollo de ecuaciones y del script de comprobación | Sección 4, `state_space/` y sus resultados | 
+| Gemini (Google) | Interpretación de la consigna y generación de propuestas de contenido, planificación y reparto | Borradores de secciones 1 a 5 | 
