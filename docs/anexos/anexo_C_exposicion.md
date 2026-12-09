@@ -16,4 +16,3 @@ Cada integrante completará el contenido a partir de sus diapositivas. Esta tabl
 | 10 | Riesgos y contribuciones | [Contingencias y aportes comprobados; sección 5] | 0:15 | Lizbeth Quinga |
 | | Total | | 8:00 | Todos |
 
-Ensayos cronometrados: [registrar fecha y duración]. Ajustes acordados: [completar]. Los cuatro integrantes deberán poder responder preguntas sobre cualquier parte del trabajo.
