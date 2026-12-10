@@ -46,5 +46,5 @@ Bibliografía inicial compartida, en formato IEEE. La numeración se revisará s
 | --- | --- | --- |
 | [1] | Restricción no holónoma en la sección 1, base de la sección 4 y apoyo a la cinemática | Material de modelado y controlabilidad publicado por los autores; sin páginas no verificadas |
 | [2] | Relación entre movilidad, localización y planificación en la sección 1 | Datos bibliográficos y descripción editorial; cualquier afirmación más específica requiere consultar su pasaje |
-| [3] | Plataforma de la sección 1; contraste de inventario y parámetros en la sección 2 | El catálogo no acredita el inventario ni las mediciones del robot del laboratorio |
+| [3] | Plataforma y velocidad máxima nominal en la sección 1; contraste de inventario y parámetros en la sección 2 | El catálogo no acredita el inventario ni las mediciones del robot del laboratorio |
 | [4] | Interpretación de marcos ROS en la sección 2 | Texto oficial verificado; el árbol tf2 concreto debe comprobarse en el robot |
