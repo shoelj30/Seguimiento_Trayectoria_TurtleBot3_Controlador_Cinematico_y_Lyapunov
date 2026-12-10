@@ -8,9 +8,9 @@ import numpy as np
 # PARÁMETROS DEL TURTLEBOT3 BURGER
 # (Actualizar tras la medición física en laboratorio)
 # ==========================================================
-R_MEASURED = 0.033  # Radio de rueda [m] (nominal temporal)
-L_MEASURED = 0.160  # Separación entre ruedas [m] (nominal temporal)
-PARAM_SOURCE = "Nominal fabricante (pendiente medición física en laboratorio)"
+R_MEASURED = 0.033  # Radio de rueda medido [m] (diámetro = 6.6 cm)
+L_MEASURED = 0.160  # Separación entre ruedas medida [m] (16.0 cm)
+PARAM_SOURCE = "Medición física en TurtleBot3 Burger (D = 6.6 cm, L = 16.0 cm)"
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 RESULTS_DIR = REPO_ROOT / "results"
