@@ -2,7 +2,7 @@
   "parametros": {
     "r_m": 0.033,
     "L_m": 0.16,
-    "fuente": "Nominal fabricante (pendiente medición física en laboratorio)"
+    "fuente": "Medición física en TurtleBot3 Burger (D = 6.6 cm, L = 16.0 cm)"
   },
   "max_residuo_no_holonomo": 0.0,
   "casos": [
