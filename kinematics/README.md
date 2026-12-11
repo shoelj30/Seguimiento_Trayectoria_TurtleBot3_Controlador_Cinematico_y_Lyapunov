@@ -35,7 +35,6 @@ python3 kinematics/validacion_cinematica.py
 ## Estado actual
 <div align="justify">
 
-- **Casos analíticos (reposo, línea recta y giro de 90°):** validados con parámetros nominales temporales ($r = 0.033\text{ m}$, $L = 0.160\text{ m}$).
-- **Caso experimental (TurtleBot3 Burger):** pendiente de actualización tras la medición física de $r$, $L$ y el ensayo en laboratorio.
-
+- **Casos analíticos (reposo, línea recta y giro de 90°):** validados numéricamente con parámetros medidos físicamente en el TurtleBot3 Burger ($r = 0.033\text{ m}$ a partir de $D = 6.6\text{ cm}$, y $L = 0.160\text{ m}$).
+- **Contraste preliminar en hardware real:** ensayo en línea recta mediante MATLAB/ROS 1 (69 muestras, $v_{\text{cmd}} = 0.15\text{ m/s}$ durante $4\text{ s}$) con una diferencia longitudinal de $3.5\text{ mm}$ entre el modelo y la odometría del robot.
 </div>
